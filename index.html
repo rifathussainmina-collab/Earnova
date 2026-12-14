@@ -51,7 +51,9 @@ nav a.pl{margin-top:-22px}nav a.pl .c{width:52px;height:52px;border-radius:50%;b
 <nav id="nv"></nav></div><div id="ts"></div>
 <script>(function(){
 /* ===== Firebase config: Firebase Console > Project settings > Your apps > Web app ===== */
-const FB={apiKey:"AIzaSyD2K7Jv-MQnWlobPN2_rogPDMiXRDvnXag",authDomain:"viewtube-a7359.firebaseapp.com",projectId:"viewtube-a7359",storageBucket:"viewtube-a7359.firebasestorage.app",messagingSenderId:"795869276205",appId:"1:795869276205:web:81e179ccc44838edeab0a4"};
+
+const FB = {apiKey: "AIzaSyD2K7Jv-MQnWlobPN2_rogPDMiXRDvnXag",authDomain: "viewtube-a7359.firebaseapp.com"projectId: "viewtube-a7359",storageBucket: "viewtube-a7359.firebasestorage.app",messagingSenderId: "795869276205",appId: "1:795869276205:web:81e179ccc44838edeab0a4"};
+ 
 /* ======================================================================================= */
 const tg=window.Telegram&&Telegram.WebApp;if(tg){try{tg.ready();tg.expand()}catch(e){}}
 firebase.initializeApp(FB);const auth=firebase.auth(),db=firebase.firestore(),FV=firebase.firestore.FieldValue;db.settings({experimentalAutoDetectLongPolling:true,merge:true});
